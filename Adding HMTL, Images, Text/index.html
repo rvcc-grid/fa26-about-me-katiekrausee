@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About Me</title>
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
@@ -23,6 +24,18 @@
             <h1>Web Dev I</h1>
         </div>
 
+        <!-- Mobile hamburger menu toggle -->
+        <input type="checkbox" id="menu-toggle"
+               class="menu-toggle">
+
+        <label for="menu-toggle" class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span class="menu-label">Toggle navigation menu</span>
+        </label>
+
+        <!-- Navigation links -->
         <div class="navbar-links">
             <ul>
                 <li><a href="#bio" class="nav-links">Bio</a></li>
@@ -67,12 +80,8 @@
         
     <section id="hobbies">
         <h2>My Hobbies</h2>
-
-
-        <ul>
             <p>Outside of academics, one of my biggest passions is automotive photography. I enjoy capturing cars from different perspectives and experimenting with lighting, composition, angles, and photo editing. Photography has become a creative outlet for me and something I find genuinely relaxing. I especially enjoy how different environments, such as parking garages, outdoor locations, and nighttime settings, can completely transform the atmosphere of a photograph.</p>
-              <p>I also enjoy exploring different forms of art and design, finding creative inspiration, and experimenting with new ideas. Whether I am working on a website, editing photographs, or creating artwork, I enjoy the process of turning an idea into something visual. These hobbies have helped me develop a stronger appreciation for creativity, patience, and attention to detail. I hope to continue incorporating my personal interests into my future design projects.</p>
-        </ul>
+            <p>I also enjoy exploring different forms of art and design, finding creative inspiration, and experimenting with new ideas. Whether I am working on a website, editing photographs, or creating artwork, I enjoy the process of turning an idea into something visual. These hobbies have helped me develop a stronger appreciation for creativity, patience, and attention to detail. I hope to continue incorporating my personal interests into my future design projects.</p>
     </section>
 
     <section class="gallery" id="gallery">
@@ -98,19 +107,128 @@
     <article id="lit">
         <h2>My Blog</h2>
 
-        <section id="myVideo">
-        <h2>My Website Tour</h2>
+       <!-- Research blog section -->
+<section id="lit">
+<!-- Research blog article -->
+<article id="hover-blog">
 
-        <div class="video-container">
-            <iframe
-                src="https://www.youtube.com/embed/TIelCM9_6QY"
-                title="FRAME Automotive Creative Website Tour"
-                allowfullscreen>
-            </iframe>
+    <h2>CSS Image Hover Effects: Enhancing User Experience Through Interactive Design</h2>
+
+    <p class="blog-author">Written by Katie Krause | December 2026</p>
+
+    <h3>Introduction</h3>
+
+    <p>Web design involves more than simply arranging text and images on a webpage. It also involves creating an experience that encourages visitors to interact with the content. One technique that can make a website feel more engaging is the use of CSS image hover effects. These effects allow an image to change its appearance when a user moves their cursor over it. Depending on the design, an image may enlarge, change color, become brighter, or display additional information.</p>
+
+    <p>As someone interested in graphic design and automotive photography, I wanted to explore how hover effects could enhance the presentation of photographs on a personal portfolio website. Rather than displaying images as completely static elements, CSS allows designers to introduce subtle interactions that complement the overall visual experience.</p>
+
+    <h3>How CSS Hover Effects Work</h3>
+
+    <p>Image hover effects are commonly created using the CSS :hover pseudo-class. This allows developers to apply different styling when a user's pointing device is positioned over an element. The original appearance of the image is defined in a regular CSS rule, while the changes are defined in a separate hover rule.</p>
+
+    <p>According to MDN Web Docs, CSS transitions allow changes between different property values to occur gradually instead of immediately. Developers can control the duration and timing of these transitions. For example, a transition lasting 0.4 seconds can make an image enlargement appear smoother and more natural. Combining transitions with hover states provides a relatively simple way to introduce interaction without requiring JavaScript.</p>
+
+    <h3>Image Zoom Effects</h3>
+
+    <p>One common image hover effect is zooming. This can be accomplished using the CSS transform property with the scale function. MDN Web Docs explains that transformations can change the visual presentation of an element through operations such as scaling, rotation, and translation.</p>
+
+    <p>For example, applying scale(1.1) increases the displayed size of an image by ten percent. Placing the image inside a container with overflow set to hidden prevents the enlarged image from extending beyond its original boundaries. This creates a controlled zoom effect that is particularly useful for photography galleries because it draws attention to visual details without rearranging the surrounding content.</p>
+
+    <!-- Interactive zoom demonstration -->
+    <figure class="blog-demo demo-zoom">
+        <div class="demo-image">
+            <img src="images/red-wheel-640w.jpg"
+                 alt="Close-up photograph of a red car's rim">
         </div>
+        <figcaption>Example 1: Hover over the photograph to see the zoom effect.</figcaption>
+    </figure>
 
-        <p>A screen recording showcasing my FRAME Automotive Creative website.</p>
-    </section>
+    <h3>Grayscale and Color Effects</h3>
+
+    <p>Another technique involves using CSS filters to change the visual appearance of an image. The grayscale filter can remove color from a photograph, creating a black-and-white appearance. When combined with a hover state, the original colors can gradually return as the visitor moves their cursor over the image.</p>
+
+    <p>This effect is especially appealing in photography portfolios because it creates a noticeable contrast between two visual states. It can also help establish a consistent initial appearance across a collection of photographs. However, designers should consider whether removing color supports the intended presentation, since color may be an important part of the photographer's original composition.</p>
+
+    <!-- Interactive grayscale demonstration -->
+    <figure class="blog-demo demo-grayscale">
+        <div class="demo-image">
+            <img src="images/night-meet-640w.jpg"
+                 alt="Lamborghini at a nighttime car meet">
+        </div>
+        <figcaption>Example 2: Hover over the photograph to restore its original colors.</figcaption>
+    </figure>
+
+    <h3>Image Overlay Effects</h3>
+
+    <p>W3Schools demonstrates several approaches to image overlays, including effects that gradually reveal text when an image is hovered over. These overlays can provide additional information, such as the title of a photograph, a project description, or the name of a featured subject.</p>
+
+    <p>Overlays are particularly useful for portfolio websites because they allow designers to maintain a clean appearance while introducing supplementary information. However, important information should not be available exclusively through hovering, since touchscreen users may not be able to interact with the image in the same way.</p>
+
+    <!-- Interactive overlay demonstration -->
+    <figure class="blog-demo demo-overlay">
+        <div class="demo-image">
+            <img src="images/gray-gt86-640w.jpg"
+                 alt="Gray Toyota GT86">
+            <div class="overlay-text">Automotive Photography</div>
+        </div>
+        <figcaption>Example 3: A decorative text overlay appears when hovering.</figcaption>
+    </figure>
+
+    <h3>Responsive Design and Accessibility</h3>
+
+    <p>Although hover effects can improve the visual experience of a website, accessibility and responsive design should remain important considerations. Desktop users typically interact with websites using a mouse or trackpad, while mobile users rely primarily on touchscreens. Consequently, hover effects should be treated as additional visual enhancements rather than necessary interactions.</p>
+
+    <p>The accessibility guidance provided by web.dev also discusses the importance of respecting reduced-motion preferences. Some visitors may experience discomfort when viewing certain types of animation. Developers can use the prefers-reduced-motion media query to reduce or disable unnecessary movement based on a visitor's device settings.</p>
+
+    <h3>Conclusion</h3>
+
+    <p>Researching CSS image hover effects helped me understand how relatively simple CSS properties can contribute to a more interactive and visually engaging website. Transitions, transformations, filters, and overlays provide designers with several opportunities to enhance the presentation of images. I incorporated similar techniques into my automotive photography gallery to create a more polished browsing experience.</p>
+
+    <p>Ultimately, I believe hover effects are most effective when they support the content rather than distract from it. By balancing creativity, functionality, responsiveness, and accessibility, designers can create interactive websites that remain enjoyable and easy to navigate.</p>
+
+    <h3>Research Sources</h3>
+
+    <ul class="blog-sources">
+        <li>
+            <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Transitions/Using">
+                MDN Web Docs — Using CSS Transitions
+            </a>
+        </li>
+        <li>
+            <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/transform">
+                MDN Web Docs — CSS Transform
+            </a>
+        </li>
+        <li>
+            <a href="https://www.w3schools.com/howto/howto_css_image_overlay.asp">
+                W3Schools — Image Hover Overlay Effects
+            </a>
+        </li>
+        <li>
+            <a href="https://web.dev/learn/design/accessibility">
+                web.dev — Accessibility
+            </a>
+        </li>
+    </ul>
+
+</article>
+
+</section>
+
+<!-- Website tour video -->
+<section id="myVideo">
+    <h2>My Website Tour</h2>
+
+    <div class="video-container">
+        <iframe
+            src="https://www.youtube.com/embed/TIelCM9_6QY"
+            title="FRAME Automotive Creative Website Tour"
+            allowfullscreen>
+        </iframe>
+    </div>
+
+    <p>A screen recording showcasing my FRAME Automotive Creative website.</p>
+</section>
     </article>
 
     <section id="contact">
@@ -120,6 +238,8 @@
         <input type="hidden" name="access_key" value="36139cfd-8657-4daa-8037-fa229db90495">
         <input type="hidden" name="subject" value="New message from my About Me page">
         <input type="hidden" name="redirect" value="https://rvcc-grid.github.io/fa26-about-me-katiekrausee/Adding%20HMTL,%20Images,%20Text/thanks.html">
+            <fieldset>
+
             <legend>Contact Form</legend>
 
             <label for="name">Name:</label>

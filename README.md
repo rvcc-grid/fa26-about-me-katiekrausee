@@ -110,6 +110,21 @@ Page fragment links allow visitors to navigate directly to individual sections, 
 
 The navigation bar also incorporates my original personal logo to establish a consistent visual identity.
 
+## Responsive Hamburger Navigation
+
+The final website includes a CSS-only hamburger navigation
+menu for mobile and tablet screen sizes.
+
+The menu uses a checkbox toggle, CSS sibling selectors,
+media queries, and transforms to control its appearance.
+
+On smaller screens, visitors can open and close the
+navigation menu. On larger screens, the website displays
+a traditional horizontal navigation bar.
+
+The navigation also incorporates keyboard focus styling
+and reduced-motion preferences.
+
 ## Final Design Improvements
 
 During the final development stage, I refined the website to create a more cohesive and professional personal portfolio.
@@ -160,6 +175,21 @@ The layouts were reviewed for readability, image positioning, navigation, spacin
 - Web3Forms
 - Safari Responsive Design Mode
 
+## Research Blog: CSS Image Hover Effects
+
+My research article explores how CSS image hover effects
+can enhance visual presentation and user interaction.
+
+The article includes three original interactive demonstrations
+using my automotive photography:
+
+- Image zoom using CSS transforms and transitions.
+- Grayscale-to-color effects using CSS filters.
+- Decorative text overlays using positioning and opacity.
+
+The demonstrations also incorporate responsive design
+considerations and reduced-motion preferences.
+
 ## Citations and Resources
 
 - [Google Fonts](https://fonts.google.com/) — Website typography.
@@ -169,6 +199,10 @@ The layouts were reviewed for readability, image positioning, navigation, spacin
 - [Placehold.co](https://placehold.co/) — Color palette swatches for design documentation.
 - [GitHub Markdown Documentation](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) — README formatting.
 - [Make a README](https://www.makeareadme.com/) — Project documentation guidance.
+- [MDN Web Docs — Using CSS Transitions](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Transitions/Using)
+- [MDN Web Docs — CSS Transform](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/transform)
+- [W3Schools — Image Hover Overlay Effects](https://www.w3schools.com/howto/howto_css_image_overlay.asp)
+- [web.dev — Accessibility](https://web.dev/learn/design/accessibility)
 - IDMX 225 course materials — HTML, CSS, responsive design, and navigation tutorials.
 
 All automotive photographs featured in the gallery and the personal monogram are my original work.

@@ -555,3 +555,150 @@ footer .copyright {
     padding-top: 1.5rem;
     margin-top: 1.5rem;
 }
+
+/* Research blog article */
+#hover-blog {
+    box-sizing: border-box;
+    max-width: 50rem;
+    margin: 3rem auto;
+    padding: 1.5rem;
+    color: var(--charcoal);
+    line-height: 1.8;
+    text-align: left;
+}
+
+#hover-blog h2 {
+    color: var(--navy);
+    font-size: 2rem;
+    text-align: center;
+    line-height: 1.3;
+}
+
+#hover-blog h3 {
+    color: var(--terracotta-dark);
+    font-size: 1.4rem;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+}
+
+#hover-blog p {
+    margin-bottom: 1.25rem;
+}
+
+#hover-blog .blog-author {
+    text-align: center;
+    font-size: 0.85rem;
+    color: var(--charcoal);
+    margin-bottom: 2rem;
+}
+
+/* Interactive blog demonstrations */
+#hover-blog .blog-demo {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 1rem;
+    background-color: var(--sand);
+    border-radius: 12px;
+}
+
+.demo-image {
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+#hover-blog .demo-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: transform 0.4s ease,
+                filter 0.4s ease;
+}
+
+#hover-blog figcaption {
+    text-align: center;
+    font-size: 0.9rem;
+    padding: 1rem 0 0;
+    color: var(--charcoal);
+}
+
+/* Decorative image overlay */
+.overlay-text {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 1rem;
+    background-color: rgba(36, 52, 71, 0.95);
+    color: var(--cream);
+    text-align: center;
+    transition: opacity 0.4s ease;
+}
+
+/* Interactive effects for mouse-enabled devices */
+@media (hover: hover) and (pointer: fine) {
+
+    /* Example 1: Image zoom */
+    .demo-zoom:hover img {
+        transform: scale(1.1);
+    }
+
+    /* Example 2: Grayscale to color */
+    .demo-grayscale img {
+        filter: grayscale(100%);
+    }
+
+    .demo-grayscale:hover img {
+        filter: grayscale(0%);
+    }
+
+    /* Example 3: Text overlay */
+    .demo-overlay .overlay-text {
+        opacity: 0;
+    }
+
+    .demo-overlay:hover .overlay-text {
+        opacity: 1;
+    }
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+    #hover-blog .demo-image img,
+    #hover-blog .overlay-text {
+        transition: none;
+    }
+
+    #hover-blog .demo-zoom:hover img {
+        transform: none;
+    }
+}
+
+/* Blog research citations */
+#hover-blog .blog-sources {
+    padding-left: 1.5rem;
+    overflow-wrap: anywhere;
+}
+
+#hover-blog .blog-sources a {
+    color: var(--terracotta-dark);
+    text-decoration: underline;
+}
+
+/* Mobile blog layout */
+@media screen and (max-width: 600px) {
+    #hover-blog {
+        padding: 0.75rem;
+    }
+
+    #hover-blog h2 {
+        font-size: 1.6rem;
+    }
+
+    #hover-blog h3 {
+        font-size: 1.2rem;
+    }
+}
